@@ -17,7 +17,7 @@ Three short projects on public data. Each script prints its results and makes a 
 
 `ffmpeg` must be installed for the videos. Get ECG record 100 from the MIT-BIH Arrhythmia Database on PhysioNet.
 
-The finished videos are in `videos/`.
+The finished videos are in `videos/`. Notebook versions of two demos are in `notebooks/`.
 
 ## Limits
 
